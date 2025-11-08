@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.Meoredavaleba" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Disable default Material button tint to avoid purple color -->
+        <item name="materialButtonStyle">@style/Widget.Button.Normal</item>
+    </style>
+
+    <style name="Theme.Meoredavaleba" parent="Base.Theme.Meoredavaleba" />
+
+    <!-- Our custom button style removing tint -->
+    <style name="Widget.Button.Normal" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@null</item>
+        <item name="android:backgroundTint">@null</item>
+
+        <item name="android:foregroundTint">@null</item>
+
+        <item name="android:drawableTint">@null</item>
+    </style>
+
+</resources>
